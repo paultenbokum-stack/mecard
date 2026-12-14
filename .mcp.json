@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mecard-insights": {
+      "type": "http",
+      "url": "https://mecard.co.za/api/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${INSIGHTS_MCP_TOKEN}"
+      }
+    }
+  }
+}
